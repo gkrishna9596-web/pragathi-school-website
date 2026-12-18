@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Pragathi Composite High School, Chintamani</title>
+  <meta name="description" content="Photos and film of campus life at Pragathi Composite High School, Chintamani.">
+  <meta name="theme-color" content="#0b0f2f">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <script>(function(d){d.classList.add("js");try{if(!sessionStorage.getItem("pv")){d.classList.add("first-visit");sessionStorage.setItem("pv","1")}else if(sessionStorage.getItem("pt")){d.classList.add("in-transition");sessionStorage.removeItem("pt")}}catch(e){}})(document.documentElement);</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Preloader (first visit only) -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__top"><span>Chintamani</span><span>Est. 1994</span></div>
+    <div class="loader__center">
+      <img class="loader__logo" src="assets/logo.png" alt="">
+      <div class="loader__name">Pragathi<br>Composite High School</div>
+    </div>
+    <div class="loader__count">000</div>
+    <div class="loader__bar"></div>
+  </div>
+  <div class="curtain" aria-hidden="true"><img src="assets/logo.png" alt=""></div>
+
+  <header class="header">
+    <div class="wrap header__inner">
+      <a href="index.html" class="brand" aria-label="Pragathi Composite High School, home">
+        <img src="assets/logo.png" alt="" width="54" height="54">
+        <span><span class="brand__name">Pragathi</span><span class="brand__sub">Composite High School</span></span>
+      </a>
+      <nav class="nav" aria-label="Main"><a class="nav__link" data-nav href="index.html"><span class="roll"><span>Home</span></span></a><a class="nav__link" data-nav href="about.html"><span class="roll"><span>About</span></span></a><a class="nav__link" data-nav href="academics.html"><span class="roll"><span>Academics</span></span></a><a class="nav__link" data-nav href="facilities.html"><span class="roll"><span>Facilities</span></span></a><a class="nav__link" data-nav href="admissions.html"><span class="roll"><span>Admissions</span></span></a><a class="nav__link" data-nav href="gallery.html"><span class="roll"><span>Gallery</span></span></a><a class="nav__link" data-nav href="contact.html"><span class="roll"><span>Contact</span></span></a>
+        <a href="admissions.html#enquiry" class="btn " >Enquire now<span class="btn__icon"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+      </nav>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__lines"></span></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu">
+    <nav class="menu__links" aria-label="Mobile"><a href="index.html"><span><small>01</small>Home</span></a><a href="about.html"><span><small>02</small>About</span></a><a href="academics.html"><span><small>03</small>Academics</span></a><a href="facilities.html"><span><small>04</small>Facilities</span></a><a href="admissions.html"><span><small>05</small>Admissions</span></a><a href="gallery.html"><span><small>06</small>Gallery</span></a><a href="contact.html"><span><small>07</small>Contact</span></a></nav>
+    <div class="menu__side">
+      <img src="assets/img/aerial-assembly.jpg" alt="" loading="lazy">
+      <div><b>Call the office</b><a href="tel:08154251515">08154 251515</a></div>
+      <div><b>Visit</b>#10, MG Road, Behind Adarsha Theatre, Chintamani 563125</div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap page-hero__top">
+        <div>
+          <ul class="crumbs" data-intro><li><a href="index.html">Home</a></li><li>Gallery</li></ul>
+          <h1 class="h1" data-split="intro">Moments from <em>campus</em></h1>
+        </div>
+        <p data-intro>Classrooms, laboratories, sports and celebrations: everyday life at Pragathi in pictures and film.</p>
+      </div>
+      <div class="page-hero__media"><img src="assets/img/dance.jpg" alt="Students performing classical dance" data-parallax="8"></div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="head-row"><div><span class="label" data-reveal>School film</span><h2 class="h2" data-split="lines">Pragathi <em>in motion</em>.</h2></div><p data-reveal>A short film about our campus, classrooms, labs, sports and culture. Press play to watch with sound.</p></div>
+        <div class="video-feature" data-video="video/teaser.mp4" data-img role="button" aria-label="Play school film">
+          <video data-autoplay muted loop playsinline preload="none" poster="video/poster.jpg"><source src="video/teaser-bg.mp4#t=8" type="video/mp4"></video>
+          <span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ivory">
+      <div class="wrap">
+        <div class="head-row"><div><span class="label" data-reveal>Photos</span><h2 class="h2" data-split="lines">Photo <em>gallery</em>.</h2></div><span></span></div>
+        <div class="filters" role="toolbar" aria-label="Filter photos" data-reveal>
+          <button type="button" class="is-active" data-filter="all">All</button>
+          <button type="button" data-filter="campus">Campus</button>
+          <button type="button" data-filter="classroom">Classrooms</button>
+          <button type="button" data-filter="labs">Labs &amp; library</button>
+          <button type="button" data-filter="sports">Sports</button>
+          <button type="button" data-filter="culture">Culture</button>
+        </div>
+        <div class="masonry">
+          <a class="masonry__item" href="assets/img/aerial-assembly.jpg" data-lightbox data-category="campus" data-caption="Morning assembly from above"><img src="assets/img/aerial-assembly.jpg" alt="Morning assembly from above" loading="lazy"><figcaption>Morning assembly from above</figcaption></a>
+          <a class="masonry__item" href="assets/img/classroom.jpg" data-lightbox data-category="classroom" data-caption="Attentive students in class"><img src="assets/img/classroom.jpg" alt="Attentive students in class" loading="lazy"><figcaption>Attentive students in class</figcaption></a>
+          <a class="masonry__item" href="assets/img/dance.jpg" data-lightbox data-category="culture" data-caption="Classical dance"><img src="assets/img/dance.jpg" alt="Classical dance" loading="lazy"><figcaption>Classical dance</figcaption></a>
+          <a class="masonry__item" href="assets/img/computer-lab.jpg" data-lightbox data-category="labs" data-caption="Computer lab"><img src="assets/img/computer-lab.jpg" alt="Computer lab" loading="lazy"><figcaption>Computer lab</figcaption></a>
+          <a class="masonry__item" href="assets/img/campus-gate.jpg" data-lightbox data-category="campus" data-caption="School building from the main gate"><img src="assets/img/campus-gate.jpg" alt="School building from the main gate" loading="lazy"><figcaption>School building from the main gate</figcaption></a>
+          <a class="masonry__item" href="assets/img/sports-ground.jpg" data-lightbox data-category="sports" data-caption="Running race"><img src="assets/img/sports-ground.jpg" alt="Running race" loading="lazy"><figcaption>Running race</figcaption></a>
+          <a class="masonry__item" href="assets/img/primary-class.jpg" data-lightbox data-category="classroom" data-caption="Primary classroom"><img src="assets/img/primary-class.jpg" alt="Primary classroom" loading="lazy"><figcaption>Primary classroom</figcaption></a>
+          <a class="masonry__item" href="assets/img/chemistry-lab.jpg" data-lightbox data-category="labs" data-caption="Science laboratory"><img src="assets/img/chemistry-lab.jpg" alt="Science laboratory" loading="lazy"><figcaption>Science laboratory</figcaption></a>
+          <a class="masonry__item" href="assets/img/games.jpg" data-lightbox data-category="sports" data-caption="Games on the ground"><img src="assets/img/games.jpg" alt="Games on the ground" loading="lazy"><figcaption>Games on the ground</figcaption></a>
+          <a class="masonry__item" href="assets/img/staff.jpg" data-lightbox data-category="campus" data-caption="Our teaching staff"><img src="assets/img/staff.jpg" alt="Our teaching staff" loading="lazy"><figcaption>Our teaching staff</figcaption></a>
+          <a class="masonry__item" href="assets/img/teacher-globe.jpg" data-lightbox data-category="classroom" data-caption="Geography lesson"><img src="assets/img/teacher-globe.jpg" alt="Geography lesson" loading="lazy"><figcaption>Geography lesson</figcaption></a>
+          <a class="masonry__item" href="assets/img/dance-practice.jpg" data-lightbox data-category="culture" data-caption="Dance practice"><img src="assets/img/dance-practice.jpg" alt="Dance practice" loading="lazy"><figcaption>Dance practice</figcaption></a>
+          <a class="masonry__item" href="assets/img/library.jpg" data-lightbox data-category="labs" data-caption="School library"><img src="assets/img/library.jpg" alt="School library" loading="lazy"><figcaption>School library</figcaption></a>
+          <a class="masonry__item" href="assets/img/playground.jpg" data-lightbox data-category="sports" data-caption="Playground fun"><img src="assets/img/playground.jpg" alt="Playground fun" loading="lazy"><figcaption>Playground fun</figcaption></a>
+          <a class="masonry__item" href="assets/img/building.jpg" data-lightbox data-category="campus" data-caption="Our school building"><img src="assets/img/building.jpg" alt="Our school building" loading="lazy"><figcaption>Our school building</figcaption></a>
+          <a class="masonry__item" href="assets/img/smart-class.jpg" data-lightbox data-category="classroom" data-caption="Presentation in the smart class"><img src="assets/img/smart-class.jpg" alt="Presentation in the smart class" loading="lazy"><figcaption>Presentation in the smart class</figcaption></a>
+          <a class="masonry__item" href="assets/img/science-lab.jpg" data-lightbox data-category="labs" data-caption="Experiment in progress"><img src="assets/img/science-lab.jpg" alt="Experiment in progress" loading="lazy"><figcaption>Experiment in progress</figcaption></a>
+          <a class="masonry__item" href="assets/img/pt-exercise.jpg" data-lightbox data-category="sports" data-caption="Physical education"><img src="assets/img/pt-exercise.jpg" alt="Physical education" loading="lazy"><figcaption>Physical education</figcaption></a>
+          <a class="masonry__item" href="assets/img/corridor-run.jpg" data-lightbox data-category="culture" data-caption="End of the school day"><img src="assets/img/corridor-run.jpg" alt="End of the school day" loading="lazy"><figcaption>End of the school day</figcaption></a>
+          <a class="masonry__item" href="assets/img/class-teacher.jpg" data-lightbox data-category="classroom" data-caption="At the blackboard"><img src="assets/img/class-teacher.jpg" alt="At the blackboard" loading="lazy"><figcaption>At the blackboard</figcaption></a>
+          <a class="masonry__item" href="assets/img/computer-lab-2.jpg" data-lightbox data-category="labs" data-caption="Students in the computer lab"><img src="assets/img/computer-lab-2.jpg" alt="Students in the computer lab" loading="lazy"><figcaption>Students in the computer lab</figcaption></a>
+          <a class="masonry__item" href="assets/img/school-bus.jpg" data-lightbox data-category="campus" data-caption="School bus"><img src="assets/img/school-bus.jpg" alt="School bus" loading="lazy"><figcaption>School bus</figcaption></a>
+          <a class="masonry__item" href="assets/img/activity-learning.jpg" data-lightbox data-category="classroom" data-caption="Learning with activity materials"><img src="assets/img/activity-learning.jpg" alt="Learning with activity materials" loading="lazy"><figcaption>Learning with activity materials</figcaption></a>
+          <a class="masonry__item" href="assets/img/assembly-bw.jpg" data-lightbox data-category="sports" data-caption="Morning assembly"><img src="assets/img/assembly-bw.jpg" alt="Morning assembly" loading="lazy"><figcaption>Morning assembly</figcaption></a>
+          <a class="masonry__item" href="assets/img/craft.jpg" data-lightbox data-category="labs" data-caption="Project work"><img src="assets/img/craft.jpg" alt="Project work" loading="lazy"><figcaption>Project work</figcaption></a>
+          <a class="masonry__item" href="assets/img/classroom-wide.jpg" data-lightbox data-category="classroom" data-caption="Students at work"><img src="assets/img/classroom-wide.jpg" alt="Students at work" loading="lazy"><figcaption>Students at work</figcaption></a>
+          <a class="masonry__item" href="assets/img/students-walk.jpg" data-lightbox data-category="culture" data-caption="Students on campus"><img src="assets/img/students-walk.jpg" alt="Students on campus" loading="lazy"><figcaption>Students on campus</figcaption></a>
+          <a class="masonry__item" href="assets/img/school-bus-top.jpg" data-lightbox data-category="campus" data-caption="Boarding the school bus"><img src="assets/img/school-bus-top.jpg" alt="Boarding the school bus" loading="lazy"><figcaption>Boarding the school bus</figcaption></a>
+          <a class="masonry__item" href="assets/img/activity-room.jpg" data-lightbox data-category="classroom" data-caption="Painted activity room"><img src="assets/img/activity-room.jpg" alt="Painted activity room" loading="lazy"><figcaption>Painted activity room</figcaption></a>
+          <a class="masonry__item" href="assets/img/aerial-town.jpg" data-lightbox data-category="campus" data-caption="Chintamani town"><img src="assets/img/aerial-town.jpg" alt="Chintamani town" loading="lazy"><figcaption>Chintamani town</figcaption></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <p class="footer__lead">Progress, <em>one child</em> at a time — since 1994.</p>
+          <div style="margin-top:30px"><a href="admissions.html#enquiry" class="btn btn--light" >Admission enquiry<span class="btn__icon"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div>
+        </div>
+        <div>
+          <h5>Explore</h5>
+          <ul>
+            <li><a href="about.html"><span class="roll"><span>About</span></span></a></li>
+            <li><a href="academics.html"><span class="roll"><span>Academics</span></span></a></li>
+            <li><a href="facilities.html"><span class="roll"><span>Facilities</span></span></a></li>
+            <li><a href="gallery.html"><span class="roll"><span>Gallery</span></span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Parents</h5>
+          <ul>
+            <li><a href="admissions.html"><span class="roll"><span>Admissions</span></span></a></li>
+            <li><a href="admissions.html#documents"><span class="roll"><span>Documents</span></span></a></li>
+            <li><a href="admissions.html#faq"><span class="roll"><span>FAQs</span></span></a></li>
+            <li><a href="contact.html"><span class="roll"><span>Contact</span></span></a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Visit &amp; contact</h5>
+          <ul>
+            <li>#10, MG Road, Behind Adarsha Theatre,<br>Chintamani 563125</li>
+            <li><a href="tel:08154251515">08154 251515</a></li>
+            <li><a href="mailto:Pragathischoolcmy@gmail.com">Pragathischoolcmy@gmail.com</a></li>
+            <li>Mon – Sat · 9:00 AM – 3:30 PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__word" aria-hidden="true">Pragathi</div>
+    <div class="wrap"><div class="footer__bottom">
+      <span>&copy; <span data-year>2026</span> Pragathi Composite High School, Chintamani · Karnataka State Board</span>
+      <a href="#" class="to-top" data-top>Back to top ↑</a>
+    </div></div>
+  </footer>
+
+  <div class="lightbox" role="dialog" aria-label="Media viewer">
+    <button class="lb-btn lb-close" type="button" aria-label="Close">&#x2715;</button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous">&larr;</button>
+    <div class="lightbox__media"></div>
+    <button class="lb-btn lb-next" type="button" aria-label="Next">&rarr;</button>
+    <div class="lightbox__cap"></div>
+  </div>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/split-type.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

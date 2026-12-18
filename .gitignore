@@ -1,0 +1,10 @@
+# Original teaser (159 MB) is over GitHub's 100 MB file limit; the site uses the compressed copies
+video/Teaser Pragathi School.mp4
+
+# Local Claude settings
+.claude/settings.local.json
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
